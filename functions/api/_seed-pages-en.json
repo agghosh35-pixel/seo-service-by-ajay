@@ -1,0 +1,495 @@
+{
+ "pages": [
+  {
+   "id": "page-en-home",
+   "lang": "en",
+   "path": "",
+   "slug": "home",
+   "title": "SEO Service By Ajay | SEO, Local SEO & AI Search for Doctors and Businesses",
+   "body": "<section class=\"hero\"><div class=\"wrap\"><p class=\"eyebrow\">SEO · AEO · GEO · AI Search</p><h1>Get found on Google, Maps and AI search</h1><p>SEO Service By Ajay helps doctors, clinics, local businesses and B2B companies rank where customers actually search — Google, Google Maps and AI answer engines. Founded by Ajay Ghosh, SEO and AI Search Specialist, based in Bangladesh and serving local and global clients.</p>\n<div class=\"cta-row\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp +8801939413702</a></div></div></section><section><div class=\"wrap\"><h2>Why businesses choose us</h2>\n<p class=\"lead\">Honest SEO with no fake promises: we audit first, fix what matters, and report progress in plain language. No invented reviews, no guaranteed rankings — just work that makes you easier to find and easier to choose.</p>\n<div class=\"grid\">\n<article class=\"card\"><h3>Doctors & clinics first</h3><p>Ethical medical SEO, chamber profiles and a doctor directory with registration-checked listings.</p><a class=\"more\" href=\"/industries/doctors-and-clinics\">Learn more →</a></article>\n<article class=\"card\"><h3>Local + AI search together</h3><p>Map Pack visibility plus AEO/GEO so AI answers cite your business too.</p><a class=\"more\" href=\"/services/llm-seo-ai-search-optimization\">Learn more →</a></article>\n<article class=\"card\"><h3>Bangla & English</h3><p>Content and keyword research in natural Bangla and English, matching how your customers search.</p><a class=\"more\" href=\"/services/content-seo\">Learn more →</a></article>\n</div></div></section>\n<section class=\"soft\"><div class=\"wrap\"><h2>Our SEO and AI search services</h2>{{SERVICES_GRID}}</div></section>\n<section><div class=\"wrap\"><h2>Who we help</h2>{{INDUSTRIES_GRID}}</div></section>\n<section class=\"soft\"><div class=\"wrap\"><h2>Find a doctor</h2>\n<p class=\"lead\">Search our doctor directory by specialty, area and district. Only approved profiles are listed, and Verified means we manually checked the registration number.</p>\n<p><a class=\"btn blue\" href=\"/doctors\">Search doctors</a> <a class=\"btn ghost\" href=\"/doctors/list-your-profile\">List Your Profile</a></p></div></section><section><div class=\"wrap\"><div class=\"ctaband\"><h2>Get your free SEO audit</h2><p>Tell us about your business and website. We will review your Google presence and reply with honest, prioritised next steps — no obligation, no ranking promises.</p>\n<div class=\"cta-row\" style=\"justify-content:center\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp</a></div></div></div></section>",
+   "excerpt": "SEO Service By Ajay helps doctors, clinics, local businesses and B2B companies rank on Google, Maps and AI search. Free SEO audit. WhatsApp +8801939413702.",
+   "featuredImage": "",
+   "status": "published",
+   "template": "default",
+   "builtin": true,
+   "seo": {
+    "metaTitle": "SEO Service By Ajay | SEO, Local SEO & AI Search for Doctors and Businesses",
+    "metaDescription": "SEO Service By Ajay helps doctors, clinics, local businesses and B2B companies rank on Google, Maps and AI search. Free SEO audit. WhatsApp +8801939413702.",
+    "focusKeyword": "",
+    "secondaryKeywords": "",
+    "ogTitle": "",
+    "ogDescription": "",
+    "ogImage": "",
+    "canonical": "",
+    "robots": {
+     "index": true,
+     "follow": true,
+     "noarchive": false,
+     "nosnippet": false,
+     "maxSnippet": ""
+    },
+    "schemaType": "WebPage",
+    "breadcrumbTitle": "",
+    "faq": []
+   }
+  },
+  {
+   "id": "page-en-about",
+   "lang": "en",
+   "path": "about",
+   "slug": "about",
+   "title": "About Us | SEO Service By Ajay",
+   "body": "<section class=\"hero\"><div class=\"wrap\"><p class=\"eyebrow\">About</p><h1>About SEO Service By Ajay</h1><p>SEO Service By Ajay is founded by Ajay Ghosh, an SEO and AI Search Specialist based in Bangladesh, serving doctors, professionals, clinics, local businesses and B2B clients locally and globally.</p>\n<div class=\"cta-row\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp +8801939413702</a></div></div></section><section><div class=\"wrap\"><h2>What do we do?</h2>\n<p class=\"lead\">We make businesses findable and choosable on Google Search, Google Maps and AI answer engines — through Local SEO, Google Business Profile optimisation, technical and content SEO, and AEO/GEO for AI search.</p>\n<h2>How do we work?</h2>\n<ol class=\"steps\"><li>Free audit of your website, profile and competitors</li><li>Clear plan: what we fix first and why</li><li>Implementation: technical, on-page, profile and content work</li><li>Monthly reporting on visibility, rankings and enquiries</li><li>Ongoing improvement based on real search data</li></ol>\n<h2>What do we never do?</h2>\n<ul class=\"tick\"><li>No fake reviews, clients or statistics</li>\n<li>No guaranteed ranking promises</li>\n<li>No paid link schemes or black-hat tricks</li>\n<li>No medical claims beyond your qualifications</li></ul>\n<p>Follow us on Facebook: <a href=\"https://www.facebook.com/SEOServiceByAjay\" target=\"_blank\" rel=\"noopener\">facebook.com/SEOServiceByAjay</a></p>\n</div></section><section><div class=\"wrap\"><div class=\"ctaband\"><h2>Get your free SEO audit</h2><p>Tell us about your business and website. We will review your Google presence and reply with honest, prioritised next steps — no obligation, no ranking promises.</p>\n<div class=\"cta-row\" style=\"justify-content:center\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp</a></div></div></div></section>",
+   "excerpt": "About SEO Service By Ajay, founded by Ajay Ghosh, SEO and AI Search Specialist in Bangladesh serving local and global clients.",
+   "featuredImage": "",
+   "status": "published",
+   "template": "default",
+   "builtin": true,
+   "seo": {
+    "metaTitle": "About Us | SEO Service By Ajay",
+    "metaDescription": "About SEO Service By Ajay, founded by Ajay Ghosh, SEO and AI Search Specialist in Bangladesh serving local and global clients.",
+    "focusKeyword": "",
+    "secondaryKeywords": "",
+    "ogTitle": "",
+    "ogDescription": "",
+    "ogImage": "",
+    "canonical": "",
+    "robots": {
+     "index": true,
+     "follow": true,
+     "noarchive": false,
+     "nosnippet": false,
+     "maxSnippet": ""
+    },
+    "schemaType": "WebPage",
+    "breadcrumbTitle": "",
+    "faq": []
+   }
+  },
+  {
+   "id": "page-en-blog",
+   "lang": "en",
+   "path": "blog",
+   "slug": "blog",
+   "title": "Blog | SEO Service By Ajay",
+   "body": "<section class=\"hero\"><div class=\"wrap\"><p class=\"eyebrow\">Blog</p><h1>SEO and AI search insights</h1><p>Practical guides for doctors, clinics and businesses on Google, Maps and AI search visibility.</p>\n<div class=\"cta-row\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp +8801939413702</a></div></div></section><section><div class=\"wrap\"><div id=\"blog-results\"><p>…</p></div></div></section><section><div class=\"wrap\"><div class=\"ctaband\"><h2>Get your free SEO audit</h2><p>Tell us about your business and website. We will review your Google presence and reply with honest, prioritised next steps — no obligation, no ranking promises.</p>\n<div class=\"cta-row\" style=\"justify-content:center\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp</a></div></div></div></section>",
+   "excerpt": "Practical SEO, Local SEO and AI search guides for doctors, clinics and businesses from SEO Service By Ajay.",
+   "featuredImage": "",
+   "status": "published",
+   "template": "default",
+   "builtin": true,
+   "seo": {
+    "metaTitle": "Blog | SEO Service By Ajay",
+    "metaDescription": "Practical SEO, Local SEO and AI search guides for doctors, clinics and businesses from SEO Service By Ajay.",
+    "focusKeyword": "",
+    "secondaryKeywords": "",
+    "ogTitle": "",
+    "ogDescription": "",
+    "ogImage": "",
+    "canonical": "",
+    "robots": {
+     "index": true,
+     "follow": true,
+     "noarchive": false,
+     "nosnippet": false,
+     "maxSnippet": ""
+    },
+    "schemaType": "WebPage",
+    "breadcrumbTitle": "",
+    "faq": []
+   }
+  },
+  {
+   "id": "page-en-contact",
+   "lang": "en",
+   "path": "contact",
+   "slug": "contact",
+   "title": "Contact | SEO Service By Ajay",
+   "body": "<section class=\"hero\"><div class=\"wrap\"><p class=\"eyebrow\">Contact</p><h1>Contact SEO Service By Ajay</h1><p>Message us on WhatsApp, call, or email — or request a free SEO audit and we will come back with honest next steps.</p>\n<div class=\"cta-row\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp +8801939413702</a></div></div></section><section><div class=\"wrap\"><div class=\"grid\">\n<article class=\"card\"><h3>WhatsApp</h3><p><a href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">+8801939413702</a></p></article>\n<article class=\"card\"><h3>Phone</h3><p><a href=\"tel:+8801939413702\">+8801939413702</a></p></article>\n<article class=\"card\"><h3>Email</h3><p><a href=\"mailto:ajayghoshseo@gmail.com\">ajayghoshseo@gmail.com</a></p></article>\n<article class=\"card\"><h3>Facebook</h3><p><a href=\"https://www.facebook.com/SEOServiceByAjay\" target=\"_blank\" rel=\"noopener\">facebook.com/SEOServiceByAjay</a></p></article>\n</div><p class=\"lead\" style=\"margin-top:26px\">Based in Bangladesh, serving local and global clients. Founded by Ajay Ghosh, SEO and AI Search Specialist.</p></div></section><section><div class=\"wrap\"><div class=\"ctaband\"><h2>Get your free SEO audit</h2><p>Tell us about your business and website. We will review your Google presence and reply with honest, prioritised next steps — no obligation, no ranking promises.</p>\n<div class=\"cta-row\" style=\"justify-content:center\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp</a></div></div></div></section>",
+   "excerpt": "Contact SEO Service By Ajay on WhatsApp +8801939413702 or email ajayghoshseo@gmail.com for SEO and AI search services.",
+   "featuredImage": "",
+   "status": "published",
+   "template": "default",
+   "builtin": true,
+   "seo": {
+    "metaTitle": "Contact | SEO Service By Ajay",
+    "metaDescription": "Contact SEO Service By Ajay on WhatsApp +8801939413702 or email ajayghoshseo@gmail.com for SEO and AI search services.",
+    "focusKeyword": "",
+    "secondaryKeywords": "",
+    "ogTitle": "",
+    "ogDescription": "",
+    "ogImage": "",
+    "canonical": "",
+    "robots": {
+     "index": true,
+     "follow": true,
+     "noarchive": false,
+     "nosnippet": false,
+     "maxSnippet": ""
+    },
+    "schemaType": "WebPage",
+    "breadcrumbTitle": "",
+    "faq": []
+   }
+  },
+  {
+   "id": "page-en-doctors",
+   "lang": "en",
+   "path": "doctors",
+   "slug": "doctors",
+   "title": "Find a Doctor | SEO Service By Ajay Doctor Directory",
+   "body": "<section class=\"hero\"><div class=\"wrap\"><p class=\"eyebrow\">Doctor Directory</p><h1>Find a doctor</h1><p>Search approved doctor profiles by specialty, area, district and country. Verified means we manually checked the registration number (BMDC in Bangladesh). No public reviews or ratings.</p>\n<div class=\"cta-row\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp +8801939413702</a></div></div></section><section><div class=\"wrap\">\n<div class=\"filters\">\n<div><label for=\"f-q\">Search name or specialty</label><input id=\"f-q\" type=\"search\"></div>\n<div><label for=\"f-country\">Country</label><select id=\"f-country\" data-all=\"All\"></select></div>\n<div><label for=\"f-district\">District / City</label><select id=\"f-district\" data-all=\"All\"></select></div>\n<div><label for=\"f-area\">Area</label><select id=\"f-area\" data-all=\"All\"></select></div>\n<div><label for=\"f-specialty\">Specialty</label><select id=\"f-specialty\" data-all=\"All\"></select></div>\n</div>\n<div id=\"doctor-results\"><p>…</p></div>\n<p style=\"margin-top:28px\"><a class=\"btn blue\" href=\"/doctors/list-your-profile\">List Your Profile</a>\n<a class=\"btn ghost\" href=\"/doctors/correction\">Request correction or removal</a></p>\n</div></section>",
+   "excerpt": "Search approved doctor profiles by specialty, area, district and country. Verified profiles have manually checked registration numbers.",
+   "featuredImage": "",
+   "status": "published",
+   "template": "default",
+   "builtin": true,
+   "seo": {
+    "metaTitle": "Find a Doctor | SEO Service By Ajay Doctor Directory",
+    "metaDescription": "Search approved doctor profiles by specialty, area, district and country. Verified profiles have manually checked registration numbers.",
+    "focusKeyword": "",
+    "secondaryKeywords": "",
+    "ogTitle": "",
+    "ogDescription": "",
+    "ogImage": "",
+    "canonical": "",
+    "robots": {
+     "index": true,
+     "follow": true,
+     "noarchive": false,
+     "nosnippet": false,
+     "maxSnippet": ""
+    },
+    "schemaType": "WebPage",
+    "breadcrumbTitle": "",
+    "faq": []
+   }
+  },
+  {
+   "id": "page-en-doctors/correction",
+   "lang": "en",
+   "path": "doctors/correction",
+   "slug": "correction",
+   "title": "Correction or Removal Request | SEO Service By Ajay",
+   "body": "<section class=\"hero\"><div class=\"wrap\"><p class=\"eyebrow\">Doctor Directory</p><h1>Request correction or removal</h1><p>If a doctor profile contains wrong information, or you want a profile removed, tell us here. Our admin reviews every request.</p>\n<div class=\"cta-row\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp +8801939413702</a></div></div></section><section><div class=\"wrap\"><form id=\"correction-form\">\n<div class=\"row\"><div><label for=\"c-name\">Your name *</label><input id=\"c-name\" name=\"name\" required></div>\n<div><label for=\"c-contact\">Your phone or email *</label><input id=\"c-contact\" name=\"contact\" required></div></div>\n<div class=\"row\"><div><label for=\"c-profile\">Doctor profile name / URL *</label><input id=\"c-profile\" name=\"profile\" required></div>\n<div><label for=\"c-type\">Request type *</label><select id=\"c-type\" name=\"type\" required><option value=\"correction\">Correction</option><option value=\"removal\">Removal</option></select></div></div>\n<label for=\"c-details\">Details *</label><textarea id=\"c-details\" name=\"details\" rows=\"4\" required></textarea>\n<input class=\"hp\" name=\"company_website\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\">\n<div class=\"msg\" role=\"status\"></div>\n<p><button class=\"btn\" type=\"submit\">Send Request</button></p></form></div></section>",
+   "excerpt": "Request correction or removal of a doctor profile in the SEO Service By Ajay directory.",
+   "featuredImage": "",
+   "status": "published",
+   "template": "default",
+   "builtin": true,
+   "seo": {
+    "metaTitle": "Correction or Removal Request | SEO Service By Ajay",
+    "metaDescription": "Request correction or removal of a doctor profile in the SEO Service By Ajay directory.",
+    "focusKeyword": "",
+    "secondaryKeywords": "",
+    "ogTitle": "",
+    "ogDescription": "",
+    "ogImage": "",
+    "canonical": "",
+    "robots": {
+     "index": false,
+     "follow": true,
+     "noarchive": false,
+     "nosnippet": false,
+     "maxSnippet": ""
+    },
+    "schemaType": "WebPage",
+    "breadcrumbTitle": "",
+    "faq": []
+   }
+  },
+  {
+   "id": "page-en-doctors/list-your-profile",
+   "lang": "en",
+   "path": "doctors/list-your-profile",
+   "slug": "list-your-profile",
+   "title": "List Your Doctor Profile | SEO Service By Ajay",
+   "body": "<section class=\"hero\"><div class=\"wrap\"><p class=\"eyebrow\">For Doctors</p><h1>List Your Profile</h1><p>Submit your doctor profile for our directory. Submissions stay Pending until our admin approves them and checks the registration number. Nothing is published automatically.</p>\n<div class=\"cta-row\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp +8801939413702</a></div></div></section><section><div class=\"wrap\"><form id=\"doctor-form\">\n<div class=\"row\"><div><label for=\"d-name\">Full name *</label><input id=\"d-name\" name=\"name\" required></div>\n<div><label for=\"d-degree\">Degree (e.g. MBBS, FCPS) *</label><input id=\"d-degree\" name=\"degree\" required></div></div>\n<div class=\"row\"><div><label for=\"d-spec\">Specialty *</label><input id=\"d-spec\" name=\"specialty\" required></div>\n<div><label for=\"d-reg\">Registration number (BMDC in Bangladesh) *</label><input id=\"d-reg\" name=\"registration\" required></div></div>\n<label for=\"d-qual\">Qualifications</label><textarea id=\"d-qual\" name=\"qualifications\" rows=\"2\"></textarea>\n<div class=\"row\"><div><label for=\"d-chamber\">Chamber / hospital name *</label><input id=\"d-chamber\" name=\"chamber\" required></div>\n<div><label for=\"d-addr\">Chamber address *</label><input id=\"d-addr\" name=\"address\" required></div></div>\n<div class=\"row\"><div><label for=\"d-country\">Country *</label><input id=\"d-country\" name=\"country\" required value=\"Bangladesh\"></div>\n<div><label for=\"d-district\">District / City *</label><input id=\"d-district\" name=\"district\" required></div></div>\n<div class=\"row\"><div><label for=\"d-area\">Area *</label><input id=\"d-area\" name=\"area\" required></div>\n<div><label for=\"d-phone\">Phone / Appointment number *</label><input id=\"d-phone\" name=\"phone\" required type=\"tel\"></div></div>\n<div class=\"row\"><div><label for=\"d-days\">Visiting days</label><input id=\"d-days\" name=\"days\" placeholder=\"e.g. Sat–Thu\"></div>\n<div><label for=\"d-hours\">Visiting hours</label><input id=\"d-hours\" name=\"hours\" placeholder=\"e.g. 6 PM – 9 PM\"></div></div>\n<div class=\"row\"><div><label for=\"d-web\">Website (optional)</label><input id=\"d-web\" name=\"website\" type=\"url\" placeholder=\"https://\"></div>\n<div><label for=\"d-photo\">Photo (JPG/PNG/WebP, max 2MB)</label><input id=\"d-photo\" name=\"photo\" type=\"file\" accept=\"image/jpeg,image/png,image/webp\"></div></div>\n<label style=\"font-weight:400\"><input type=\"checkbox\" name=\"consent\" required style=\"width:auto\"> I confirm this information is accurate and I consent to it being published after admin approval. *</label>\n<input class=\"hp\" name=\"company_website\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\">\n<div class=\"msg\" role=\"status\"></div>\n<p><button class=\"btn\" type=\"submit\">Submit Profile for Approval</button></p></form></div></section>",
+   "excerpt": "Doctors: submit your profile to the SEO Service By Ajay directory. Pending until admin approval and registration check.",
+   "featuredImage": "",
+   "status": "published",
+   "template": "default",
+   "builtin": true,
+   "seo": {
+    "metaTitle": "List Your Doctor Profile | SEO Service By Ajay",
+    "metaDescription": "Doctors: submit your profile to the SEO Service By Ajay directory. Pending until admin approval and registration check.",
+    "focusKeyword": "",
+    "secondaryKeywords": "",
+    "ogTitle": "",
+    "ogDescription": "",
+    "ogImage": "",
+    "canonical": "",
+    "robots": {
+     "index": false,
+     "follow": true,
+     "noarchive": false,
+     "nosnippet": false,
+     "maxSnippet": ""
+    },
+    "schemaType": "WebPage",
+    "breadcrumbTitle": "",
+    "faq": []
+   }
+  },
+  {
+   "id": "page-en-free-seo-audit",
+   "lang": "en",
+   "path": "free-seo-audit",
+   "slug": "free-seo-audit",
+   "title": "Free SEO Audit | SEO Service By Ajay",
+   "body": "<section class=\"hero\"><div class=\"wrap\"><p class=\"eyebrow\">Free SEO Audit</p><h1>Get your free SEO audit</h1><p>Fill this short form and we will review your website, Google profile and competitors, then reply with honest, prioritised next steps. Free, with no obligation.</p>\n<div class=\"cta-row\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp +8801939413702</a></div></div></section><section><div class=\"wrap\"><form id=\"audit-form\" novalidate>\n<div class=\"row\"><div><label for=\"a-name\">Your name *</label><input id=\"a-name\" name=\"name\" required autocomplete=\"name\"></div>\n<div><label for=\"a-biz\">Business name *</label><input id=\"a-biz\" name=\"business\" required autocomplete=\"organization\"></div></div>\n<div class=\"row\"><div><label for=\"a-web\">Website (if any)</label><input id=\"a-web\" name=\"website\" type=\"url\" placeholder=\"https://\"></div>\n<div><label for=\"a-country\">Country *</label><input id=\"a-country\" name=\"country\" required autocomplete=\"country-name\"></div></div>\n<div class=\"row\"><div><label for=\"a-phone\">Phone / WhatsApp *</label><input id=\"a-phone\" name=\"phone\" required autocomplete=\"tel\"></div>\n<div><label for=\"a-svc\">Service needed *</label><select id=\"a-svc\" name=\"service\" required><option value=\"\">Select a service</option><option value=\"Local SEO\">Local SEO</option><option value=\"Google Business Profile Optimization\">Google Business Profile Optimization</option><option value=\"National SEO\">National SEO</option><option value=\"International SEO\">International SEO</option><option value=\"On-Page SEO\">On-Page SEO</option><option value=\"Technical SEO\">Technical SEO</option><option value=\"Off-Page SEO and Link Building\">Off-Page SEO and Link Building</option><option value=\"Content SEO\">Content SEO</option><option value=\"E-commerce SEO\">E-commerce SEO</option><option value=\"B2B SEO\">B2B SEO</option><option value=\"Entity SEO\">Entity SEO</option><option value=\"AEO (Answer Engine Optimization)\">AEO (Answer Engine Optimization)</option><option value=\"GEO (Generative Engine Optimization)\">GEO (Generative Engine Optimization)</option><option value=\"LLM SEO / AI Search Optimization\">LLM SEO / AI Search Optimization</option><option value=\"SEO Audit\">SEO Audit</option><option value=\"Doctor and Medical SEO\">Doctor and Medical SEO</option></select></div></div>\n<label for=\"a-msg\">Message</label><textarea id=\"a-msg\" name=\"message\" rows=\"4\"></textarea>\n<input class=\"hp\" name=\"company_website\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\">\n<div class=\"msg\" role=\"status\"></div>\n<p><button class=\"btn\" type=\"submit\">Request Free Audit</button></p></form></div></section>",
+   "excerpt": "Request a free SEO audit of your website and Google presence from SEO Service By Ajay. Honest, prioritised next steps, no obligation.",
+   "featuredImage": "",
+   "status": "published",
+   "template": "default",
+   "builtin": true,
+   "seo": {
+    "metaTitle": "Free SEO Audit | SEO Service By Ajay",
+    "metaDescription": "Request a free SEO audit of your website and Google presence from SEO Service By Ajay. Honest, prioritised next steps, no obligation.",
+    "focusKeyword": "",
+    "secondaryKeywords": "",
+    "ogTitle": "",
+    "ogDescription": "",
+    "ogImage": "",
+    "canonical": "",
+    "robots": {
+     "index": false,
+     "follow": true,
+     "noarchive": false,
+     "nosnippet": false,
+     "maxSnippet": ""
+    },
+    "schemaType": "WebPage",
+    "breadcrumbTitle": "",
+    "faq": []
+   }
+  },
+  {
+   "id": "page-en-industries",
+   "lang": "en",
+   "path": "industries",
+   "slug": "industries",
+   "title": "Industries | SEO Service By Ajay",
+   "body": "<section class=\"hero\"><div class=\"wrap\"><p class=\"eyebrow\">Industries</p><h1>Industries we serve</h1><p>Doctors and clinics, local businesses, e-commerce stores and B2B companies — each with search behaviour we plan around.</p>\n<div class=\"cta-row\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp +8801939413702</a></div></div></section><section><div class=\"wrap\">{{INDUSTRIES_GRID}}</div></section><section><div class=\"wrap\"><div class=\"ctaband\"><h2>Get your free SEO audit</h2><p>Tell us about your business and website. We will review your Google presence and reply with honest, prioritised next steps — no obligation, no ranking promises.</p>\n<div class=\"cta-row\" style=\"justify-content:center\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp</a></div></div></div></section>",
+   "excerpt": "SEO for doctors and clinics, local business, e-commerce and B2B by SEO Service By Ajay.",
+   "featuredImage": "",
+   "status": "published",
+   "template": "default",
+   "builtin": true,
+   "seo": {
+    "metaTitle": "Industries | SEO Service By Ajay",
+    "metaDescription": "SEO for doctors and clinics, local business, e-commerce and B2B by SEO Service By Ajay.",
+    "focusKeyword": "",
+    "secondaryKeywords": "",
+    "ogTitle": "",
+    "ogDescription": "",
+    "ogImage": "",
+    "canonical": "",
+    "robots": {
+     "index": true,
+     "follow": true,
+     "noarchive": false,
+     "nosnippet": false,
+     "maxSnippet": ""
+    },
+    "schemaType": "WebPage",
+    "breadcrumbTitle": "",
+    "faq": []
+   }
+  },
+  {
+   "id": "page-en-medical-disclaimer",
+   "lang": "en",
+   "path": "medical-disclaimer",
+   "slug": "medical-disclaimer",
+   "title": "Medical Disclaimer | SEO Service By Ajay",
+   "body": "<section class=\"hero\"><div class=\"wrap\"><p class=\"eyebrow\">Medical Disclaimer</p><h1>Medical Disclaimer</h1><p>Content on this website, including doctor profiles and articles, is for general information only and is not medical advice, diagnosis or treatment.</p>\n<div class=\"cta-row\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp +8801939413702</a></div></div></section><section><div class=\"wrap\"><h2>Information only</h2><p class='lead'>Content on this website, including doctor profiles and articles, is for general information only and is not medical advice, diagnosis or treatment.</p><h2>See a qualified professional</h2><p class='lead'>Always consult a qualified, registered medical professional for your health concerns. In an emergency, contact local emergency services immediately.</p><h2>Doctor listings</h2><p class='lead'>Directory listings show information submitted by doctors and approved by our admin. &#x27;Verified&#x27; refers only to a manual registration-number check, not to quality of care. We do not endorse any doctor or treatment.</p><h2>No doctor–patient relationship</h2><p class='lead'>Using this website does not create a doctor–patient relationship with SEO Service By Ajay or any listed doctor.</p></div></section>",
+   "excerpt": "Medical Disclaimer of SEO Service By Ajay — how we handle data, services and medical information.",
+   "featuredImage": "",
+   "status": "published",
+   "template": "default",
+   "builtin": true,
+   "seo": {
+    "metaTitle": "Medical Disclaimer | SEO Service By Ajay",
+    "metaDescription": "Medical Disclaimer of SEO Service By Ajay — how we handle data, services and medical information.",
+    "focusKeyword": "",
+    "secondaryKeywords": "",
+    "ogTitle": "",
+    "ogDescription": "",
+    "ogImage": "",
+    "canonical": "",
+    "robots": {
+     "index": true,
+     "follow": true,
+     "noarchive": false,
+     "nosnippet": false,
+     "maxSnippet": ""
+    },
+    "schemaType": "WebPage",
+    "breadcrumbTitle": "",
+    "faq": []
+   }
+  },
+  {
+   "id": "page-en-privacy-policy",
+   "lang": "en",
+   "path": "privacy-policy",
+   "slug": "privacy-policy",
+   "title": "Privacy Policy | SEO Service By Ajay",
+   "body": "<section class=\"hero\"><div class=\"wrap\"><p class=\"eyebrow\">Privacy Policy</p><h1>Privacy Policy</h1><p>When you submit the Free SEO Audit form, List Your Profile form or correction form, we collect the details you provide (name, business, contact, website and message; for doctors, profile and registration details and an optional photo).</p>\n<div class=\"cta-row\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp +8801939413702</a></div></div></section><section><div class=\"wrap\"><h2>What we collect</h2><p class='lead'>When you submit the Free SEO Audit form, List Your Profile form or correction form, we collect the details you provide (name, business, contact, website and message; for doctors, profile and registration details and an optional photo).</p><h2>How we use it</h2><p class='lead'>We use your information only to review your request, contact you about it, and — for approved doctor profiles — publish the profile information you consented to publish. We do not sell your data.</p><h2>Doctor profiles</h2><p class='lead'>Doctor profile information is published only after admin approval and your consent. You may request correction or removal at any time via the correction form.</p><h2>Analytics</h2><p class='lead'>If Google Analytics is enabled in our settings, it may collect anonymised usage data. We do not use advertising trackers beyond that.</p><h2>Data security</h2><p class='lead'>Form submissions are stored in access-controlled storage. Only the site admin can read leads and pending profiles.</p><h2>Contact</h2><p class='lead'>Privacy questions: ajayghoshseo@gmail.com or WhatsApp +8801939413702.</p></div></section>",
+   "excerpt": "Privacy Policy of SEO Service By Ajay — how we handle data, services and medical information.",
+   "featuredImage": "",
+   "status": "published",
+   "template": "default",
+   "builtin": true,
+   "seo": {
+    "metaTitle": "Privacy Policy | SEO Service By Ajay",
+    "metaDescription": "Privacy Policy of SEO Service By Ajay — how we handle data, services and medical information.",
+    "focusKeyword": "",
+    "secondaryKeywords": "",
+    "ogTitle": "",
+    "ogDescription": "",
+    "ogImage": "",
+    "canonical": "",
+    "robots": {
+     "index": true,
+     "follow": true,
+     "noarchive": false,
+     "nosnippet": false,
+     "maxSnippet": ""
+    },
+    "schemaType": "WebPage",
+    "breadcrumbTitle": "",
+    "faq": []
+   }
+  },
+  {
+   "id": "page-en-services",
+   "lang": "en",
+   "path": "services",
+   "slug": "services",
+   "title": "SEO Services | SEO Service By Ajay",
+   "body": "<section class=\"hero\"><div class=\"wrap\"><p class=\"eyebrow\">Services</p><h1>SEO and AI search services</h1><p>Sixteen focused services covering local, national and international SEO, technical and content work, and AI search optimization (AEO, GEO, LLM SEO). Every engagement starts with a free audit.</p>\n<div class=\"cta-row\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp +8801939413702</a></div></div></section><section><div class=\"wrap\">{{SERVICES_GRID}}</div></section><section><div class=\"wrap\"><div class=\"ctaband\"><h2>Get your free SEO audit</h2><p>Tell us about your business and website. We will review your Google presence and reply with honest, prioritised next steps — no obligation, no ranking promises.</p>\n<div class=\"cta-row\" style=\"justify-content:center\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp</a></div></div></div></section>",
+   "excerpt": "Local SEO, Google Business Profile, technical, content, e-commerce, B2B, AEO, GEO and LLM SEO services by SEO Service By Ajay.",
+   "featuredImage": "",
+   "status": "published",
+   "template": "default",
+   "builtin": true,
+   "seo": {
+    "metaTitle": "SEO Services | SEO Service By Ajay",
+    "metaDescription": "Local SEO, Google Business Profile, technical, content, e-commerce, B2B, AEO, GEO and LLM SEO services by SEO Service By Ajay.",
+    "focusKeyword": "",
+    "secondaryKeywords": "",
+    "ogTitle": "",
+    "ogDescription": "",
+    "ogImage": "",
+    "canonical": "",
+    "robots": {
+     "index": true,
+     "follow": true,
+     "noarchive": false,
+     "nosnippet": false,
+     "maxSnippet": ""
+    },
+    "schemaType": "WebPage",
+    "breadcrumbTitle": "",
+    "faq": []
+   }
+  },
+  {
+   "id": "page-en-terms",
+   "lang": "en",
+   "path": "terms",
+   "slug": "terms",
+   "title": "Terms of Service | SEO Service By Ajay",
+   "body": "<section class=\"hero\"><div class=\"wrap\"><p class=\"eyebrow\">Terms of Service</p><h1>Terms of Service</h1><p>SEO Service By Ajay provides SEO, Local SEO, Google Business Profile and AI search optimization services. Scope, timeline and fees for paid work are agreed in writing before work begins.</p>\n<div class=\"cta-row\"><a class=\"btn\" href=\"/free-seo-audit\">Free SEO Audit</a><a class=\"btn ghost\" href=\"https://wa.me/8801939413702\" target=\"_blank\" rel=\"noopener\">WhatsApp +8801939413702</a></div></div></section><section><div class=\"wrap\"><h2>Services</h2><p class='lead'>SEO Service By Ajay provides SEO, Local SEO, Google Business Profile and AI search optimization services. Scope, timeline and fees for paid work are agreed in writing before work begins.</p><h2>No ranking guarantee</h2><p class='lead'>Search engines and AI platforms control rankings and answers. We never guarantee specific positions, traffic, sales or AI citations.</p><h2>Client responsibilities</h2><p class='lead'>You confirm that information you provide (including doctor profile and registration details) is accurate and that you have the right to publish it.</p><h2>Doctor directory</h2><p class='lead'>Listings are published after admin approval. &#x27;Verified&#x27; means we manually checked the registration number provided; it is not a medical endorsement. &#x27;Featured (Sponsored)&#x27; marks paid placement.</p><h2>Acceptable use</h2><p class='lead'>You may not submit false, misleading or third-party data without consent, or attempt to misuse forms or the admin system.</p><h2>Contact</h2><p class='lead'>Questions about these terms: ajayghoshseo@gmail.com.</p></div></section>",
+   "excerpt": "Terms of Service of SEO Service By Ajay — how we handle data, services and medical information.",
+   "featuredImage": "",
+   "status": "published",
+   "template": "default",
+   "builtin": true,
+   "seo": {
+    "metaTitle": "Terms of Service | SEO Service By Ajay",
+    "metaDescription": "Terms of Service of SEO Service By Ajay — how we handle data, services and medical information.",
+    "focusKeyword": "",
+    "secondaryKeywords": "",
+    "ogTitle": "",
+    "ogDescription": "",
+    "ogImage": "",
+    "canonical": "",
+    "robots": {
+     "index": true,
+     "follow": true,
+     "noarchive": false,
+     "nosnippet": false,
+     "maxSnippet": ""
+    },
+    "schemaType": "WebPage",
+    "breadcrumbTitle": "",
+    "faq": []
+   }
+  },
+  {
+   "id": "page-en-doctor-listing",
+   "lang": "en",
+   "path": "doctor-listing",
+   "slug": "doctor-listing",
+   "title": "Doctor Listing — List Your Profile Free for the First Month | SEO Service By Ajay",
+   "body": "{{DOCTOR_LISTING_BODY}}",
+   "excerpt": "Doctors: list your profile free for the first month. Approval within 24 hours, dofollow link to your website, social links, Google Business Profile and Maps location. Yearly renewal ৳299, lifetime ৳599.",
+   "featuredImage": "",
+   "status": "published",
+   "template": "default",
+   "builtin": true,
+   "seo": {
+    "metaTitle": "Doctor Listing — First Month Free, ৳299/Year or ৳599 Lifetime | SEO Service By Ajay",
+    "metaDescription": "List your doctor profile free for the first month. Approval within 24 hours, dofollow website link, social links, Google Business Profile and Maps location. Yearly ৳299, lifetime ৳599.",
+    "focusKeyword": "doctor listing",
+    "secondaryKeywords": "doctor directory Bangladesh, doctor profile listing, dofollow link for doctors",
+    "ogTitle": "Doctor Listing — First Month Free, ৳299/Year or ৳599 Lifetime | SEO Service By Ajay",
+    "ogDescription": "List your doctor profile free for the first month. Approval within 24 hours, dofollow website link, social links, Google Business Profile and Maps location. Yearly ৳299, lifetime ৳599.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": {
+     "index": true,
+     "follow": true,
+     "noarchive": false,
+     "nosnippet": false,
+     "maxSnippet": ""
+    },
+    "schemaType": "Service",
+    "breadcrumbTitle": "",
+    "faq": [
+     {
+      "q": "How long does doctor listing approval take?",
+      "a": "After you submit your profile, approval is given within 24 hours after we review your information and registration number."
+     },
+     {
+      "q": "Who approves doctor listings?",
+      "a": "Only the admin of SEO Service By Ajay (Ajay Ghosh) can approve, reject or verify a doctor listing."
+     },
+     {
+      "q": "Is the first month really free?",
+      "a": "Yes. Your first month (30 days from approval) is completely free. After that, yearly renewal is ৳299 per year, or lifetime listing is ৳599 one-time."
+     },
+     {
+      "q": "Do I get a dofollow link?",
+      "a": "Yes. Your approved profile links to your website, social profiles and Google Business Profile with dofollow links (rel=\"noopener\" only)."
+     },
+     {
+      "q": "Can I add my Google Business Profile and location?",
+      "a": "Yes. Add your Google Business Profile link and Google Maps location link in the form; both are shown on your profile with a map."
+     },
+     {
+      "q": "How do I renew or pay?",
+      "a": "Message us on WhatsApp +8801939413702. Yearly renewal is ৳299/year and lifetime is ৳599 one-time. We will confirm payment details on WhatsApp."
+     },
+     {
+      "q": "Can I correct or remove my profile?",
+      "a": "Yes, use the correction or removal request form or WhatsApp us any time."
+     }
+    ]
+   }
+  }
+ ]
+}

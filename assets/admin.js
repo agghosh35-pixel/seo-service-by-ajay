@@ -1,3 +1,4 @@
+var __API_BASE=(location.hostname.endsWith('.pages.dev')?'':'https://seo-service-by-ajay.vercel.app');
 /* Admin CMS part 1/2 (helpers, dashboard, editors, Rank Math SEO) */
 "use strict";
 /* ================= helpers ================= */
@@ -29,7 +30,7 @@ function setLang(l){LANG=l;try{localStorage.setItem("cms-lang",l);}catch(e){}ren
 function api(action,body){
   var opts={method:body!==undefined?"POST":"GET",headers:{},credentials:"same-origin"};
   if(body!==undefined){opts.headers["Content-Type"]="application/json";opts.headers["X-CMS"]="1";opts.body=JSON.stringify(body||{});}
-  return fetch("https://seo-service-by-ajay.vercel.app/api/app?action="+encodeURIComponent(action),opts).then(function(r){
+  return fetch(__API_BASE+"/api/app?action="+encodeURIComponent(action),opts).then(function(r){
     return r.text().then(function(txt){var j={};try{j=txt?JSON.parse(txt):{};}catch(e){j={error:txt};}
       if(!r.ok)throw new Error(j.error||("Request failed ("+r.status+")"));return j;});
   });

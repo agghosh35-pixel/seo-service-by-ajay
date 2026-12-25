@@ -1,3 +1,4 @@
+var __API_BASE=(location.hostname.endsWith('.pages.dev')?'':'https://seo-service-by-ajay.vercel.app');
 (function(){
 "use strict";
 var lang=document.documentElement.lang==="bn"?"bn":"en";
@@ -21,7 +22,7 @@ document.addEventListener("click",function(e){
   document.querySelectorAll("nav.main .has-children.open").forEach(function(o){o.classList.remove("open");var l=o.querySelector("a");if(l)l.setAttribute("aria-expanded","false")});
 });
 // GA4 / GSC from settings (SSR already injects both — never duplicate)
-fetch("https://seo-service-by-ajay.vercel.app/api/app?action=settings-public").then(function(r){return r.json()}).then(function(s){
+fetch(__API_BASE+"/api/app?action=settings-public").then(function(r){return r.json()}).then(function(s){
  if(s.gsc&&!document.querySelector('meta[name="google-site-verification"]')){var m=document.createElement("meta");m.name="google-site-verification";m.content=s.gsc;document.head.appendChild(m);}
  if(s.ga4&&!window.__gaLoaded&&/^G-[A-Z0-9]+$/i.test(s.ga4)){window.__gaLoaded=true;var sc=document.createElement("script");sc.async=true;sc.src="https://www.googletagmanager.com/gtag/js?id="+encodeURIComponent(s.ga4);document.head.appendChild(sc);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",s.ga4);}
 }).catch(function(){});
@@ -34,7 +35,7 @@ function handleForm(id,action,okText,extra){
   var data={};new FormData(f).forEach(function(v,k){if(k!=="photo")data[k]=v});
   data.lang=lang;if(extra)extra(data,f);
   function send(){btn.disabled=true;btn.textContent=T.sending;
-   fetch("https://seo-service-by-ajay.vercel.app/api/app?action="+action,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)})
+   fetch(__API_BASE+"/api/app?action="+action,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)})
    .then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})})
    .then(function(x){btn.disabled=false;
      if(x.ok){msg.className="msg ok";msg.innerHTML=esc(okText)+' <a href="https://wa.me/8801939413702" target="_blank" rel="noopener">WhatsApp +8801939413702</a>';f.reset();}
@@ -56,7 +57,7 @@ if(cform){
   var data={postId:cform.dataset.postId||"",lang:lang};
   new FormData(cform).forEach(function(v,k){data[k]=v});
   btn.disabled=true;btn.textContent=T.sending;
-  fetch("https://seo-service-by-ajay.vercel.app/api/app?action=submit-comment",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)})
+  fetch(__API_BASE+"/api/app?action=submit-comment",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)})
   .then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})})
   .then(function(x){btn.disabled=false;
    if(x.ok){msg.className="msg ok";msg.textContent=T.commentOk;cform.reset();}
@@ -71,12 +72,12 @@ if(dwrap){
  function fill(el,vals){if(!el)return;var cur=el.value;el.innerHTML='<option value="">'+esc(el.dataset.all||"All")+"</option>"+vals.map(function(v){return'<option value="'+esc(v)+'">'+esc(v)+"</option>"}).join("");el.value=cur;}
  function load(){
   var p=new URLSearchParams();Object.keys(sel).forEach(function(k){if(sel[k]&&sel[k].value)p.set(k,sel[k].value)});
-  fetch("https://seo-service-by-ajay.vercel.app/api/app?action=doctors&"+p.toString()).then(function(r){return r.json()}).then(function(d){
+  fetch(__API_BASE+"/api/app?action=doctors&"+p.toString()).then(function(r){return r.json()}).then(function(d){
    fill(sel.country,d.options.countries);fill(sel.district,d.options.districts);fill(sel.area,d.options.areas);fill(sel.specialty,d.options.specialties);
    if(!d.doctors.length){dwrap.innerHTML='<div class="empty"><p>'+esc(d.total===0?T.noDoc:T.noMatch)+'</p><p><a class="btn" href="'+(lang==="bn"?"/bn":"")+'https://seo-service-by-ajay.vercel.app/doctors/list-your-profile">'+(lang==="bn"?"প্রোফাইল জমা দিন":"List Your Profile")+"</a></p></div>";return;}
    dwrap.innerHTML='<div class="grid">'+d.doctors.map(function(x){
     var url=(lang==="bn"?"https://seo-service-by-ajay.vercel.app/bn/doctors/":"https://seo-service-by-ajay.vercel.app/doctors/")+x.slug;
-    return '<article class="card doc-card">'+(x.hasPhoto?'<img src="https://seo-service-by-ajay.vercel.app/api/app?action=photo&id='+x.id+'" alt="'+esc(x.name)+'" width="96" height="96" loading="lazy">':"")+
+    return '<article class="card doc-card">'+(x.hasPhoto?'<img src=__API_BASE+"/api/app?action=photo&id='+x.id+'" alt="'+esc(x.name)+'" width="96" height="96" loading="lazy">':"")+
     "<h3><a href=\""+url+'">'+esc(x.name)+"</a></h3>"+
     (x.featured?'<span class="badge gold">'+T.featured+"</span>":"")+(x.verified?'<span class="badge ver">✓ '+T.verified+"</span>":"")+
     "<p>"+esc(x.degree)+"<br><strong>"+esc(x.specialty)+"</strong><br>"+esc(x.chamber)+", "+esc(x.area)+", "+esc(x.district)+"</p>"+
@@ -90,7 +91,7 @@ if(dwrap){
 // Blog list (SSR fills #blog-results with data-ssr — only fetch as fallback)
 var bwrap=document.getElementById("blog-results");
 if(bwrap&&!bwrap.hasAttribute("data-ssr")&&!bwrap.querySelector(".card,.empty")){
- fetch("https://seo-service-by-ajay.vercel.app/api/app?action=blog-list&lang="+lang).then(function(r){return r.json()}).then(function(d){
+ fetch(__API_BASE+"/api/app?action=blog-list&lang="+lang).then(function(r){return r.json()}).then(function(d){
   if(!d.posts.length){bwrap.innerHTML='<div class="empty">'+esc(T.noBlog)+"</div>";return;}
   bwrap.innerHTML='<div class="grid">'+d.posts.map(function(p){
    return '<article class="card"><h3><a href="'+(lang==="bn"?"https://seo-service-by-ajay.vercel.app/bn/blog/":"https://seo-service-by-ajay.vercel.app/blog/")+p.slug+'">'+esc(p.title)+"</a></h3><p>"+esc(p.excerpt)+'</p><a class="more" href="'+(lang==="bn"?"https://seo-service-by-ajay.vercel.app/bn/blog/":"https://seo-service-by-ajay.vercel.app/blog/")+p.slug+'">'+T.read+" →</a></article>";

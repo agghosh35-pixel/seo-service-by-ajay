@@ -19,7 +19,7 @@ function seoPanelHtml(prefix,seo,urlPath){
    +'<label for="'+prefix+'-mt">SEO title</label><input type="text" id="'+prefix+'-mt" class="seo-watch" value="'+esc(seo.metaTitle)+'">'+cc("mt")
    +'<label for="'+prefix+'-md">Meta description</label><textarea id="'+prefix+'-md" class="seo-watch" rows="3">'+esc(seo.metaDescription)+"</textarea>"+cc("md")
    +'<div style="display:flex;gap:8px;align-items:center;margin-top:8px"><b class="small">SERP preview</b><span class="lang-toggle"><button type="button" data-serp="desktop" class="on">Desktop</button><button type="button" data-serp="mobile">Mobile</button></span></div>'
-   +'<div class="serp" id="'+prefix+'-serp"><div class="site"><img src="/assets/logo.png" alt=""><div><div>SEO Service By Ajay</div><div class="url" id="'+prefix+'-serp-url">'+esc(SITE+(urlPath||"/"))+'</div></div></div><div class="ttl" id="'+prefix+'-serp-title"></div><div class="desc" id="'+prefix+'-serp-desc"></div></div>'
+   +'<div class="serp" id="'+prefix+'-serp"><div class="site"><img src="https://seo-service-by-ajay.vercel.app/assets/logo.png" alt=""><div><div>SEO Service By Ajay</div><div class="url" id="'+prefix+'-serp-url">'+esc(SITE+(urlPath||"/"))+'</div></div></div><div class="ttl" id="'+prefix+'-serp-title"></div><div class="desc" id="'+prefix+'-serp-desc"></div></div>'
    +'<ul class="checklist" id="'+prefix+'-checklist"></ul></div>'
    /* URL / Permalink */
    +'<div data-seopane="url" style="display:none">'
@@ -59,7 +59,7 @@ function seoPanelHtml(prefix,seo,urlPath){
    +'<label for="'+prefix+'-ogt">OG / Facebook title</label><input type="text" id="'+prefix+'-ogt" class="seo-watch" value="'+esc(seo.ogTitle)+'">'
    +'<label for="'+prefix+'-ogd">OG description</label><textarea id="'+prefix+'-ogd" class="seo-watch" rows="3">'+esc(seo.ogDescription)+"</textarea>"
    +'<label>OG image</label>'+featuredImageHtml(prefix+"-og",seo.ogImage)
-   +'<div class="social-card"><img id="'+prefix+'-og-img" src="'+esc(imgSrc(seo.ogImage)||"/assets/logo.png")+'" alt=""><div class="meta"><div class="dom">seo-service-by-ajay.vercel.app</div><div class="ttl" id="'+prefix+'-og-ttl"></div><div class="small mut" id="'+prefix+'-og-desc"></div></div></div>'
+   +'<div class="social-card"><img id="'+prefix+'-og-img" src="'+esc(imgSrc(seo.ogImage)||"https://seo-service-by-ajay.vercel.app/assets/logo.png")+'" alt=""><div class="meta"><div class="dom">seo-service-by-ajay.vercel.app</div><div class="ttl" id="'+prefix+'-og-ttl"></div><div class="small mut" id="'+prefix+'-og-desc"></div></div></div>'
    +'<p class="mut small">Facebook / Twitter (summary_large_image) preview — falls back to SEO title, meta description and featured image.</p></div>'
    +"</div>";
 }
@@ -507,7 +507,7 @@ function updateSeoPanel(prefix,getCtx,exceptKind,exceptId){
   $("#"+prefix+"-og-ttl").textContent=seo.ogTitle||title;
   $("#"+prefix+"-og-desc").textContent=seo.ogDescription||desc;
   var ogImg=$("#"+prefix+"-og-img");var ogVal=($("#"+prefix+"-og-feat")||{}).value;
-  ogImg.src=imgSrc(ogVal||ctx.featuredImage)||"/assets/logo.png";
+  ogImg.src=imgSrc(ogVal||ctx.featuredImage)||"https://seo-service-by-ajay.vercel.app/assets/logo.png";
   return res;
 }
 

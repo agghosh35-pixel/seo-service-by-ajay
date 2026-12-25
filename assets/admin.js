@@ -14,7 +14,7 @@ function fmtSize(n){n=+n||0;if(n<1024)return n+" B";if(n<1048576)return (n/1024)
 function debounce(fn,ms){var t;return function(){var a=arguments,c=this;clearTimeout(t);t=setTimeout(function(){fn.apply(c,a);},ms||250);};}
 function download(name,content,type){var b=new Blob([content],{type:type||"application/json"});var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},400);}
 var SITE="https://seo-service-by-ajay.vercel.app";
-function mediaUrl(id,filename){return "/media/"+encodeURIComponent(id)+(filename?"/"+encodeURIComponent(filename):"");}
+function mediaUrl(id,filename){return "https://seo-service-by-ajay.vercel.app/media/"+encodeURIComponent(id)+(filename?"/"+encodeURIComponent(filename):"");}
 function imgSrc(v){if(!v)return "";v=String(v);var m=v.match(/action=media-file&(?:amp;)?id=([^&\s"']+)/);if(m)return mediaUrl(decodeURIComponent(m[1]));if(/^https?:\/\//i.test(v)||v.charAt(0)==="/"||v.indexOf("data:")===0)return v;return mediaUrl(v);}
 
 /* ================= i18n ================= */
@@ -29,7 +29,7 @@ function setLang(l){LANG=l;try{localStorage.setItem("cms-lang",l);}catch(e){}ren
 function api(action,body){
   var opts={method:body!==undefined?"POST":"GET",headers:{},credentials:"same-origin"};
   if(body!==undefined){opts.headers["Content-Type"]="application/json";opts.headers["X-CMS"]="1";opts.body=JSON.stringify(body||{});}
-  return fetch("/api/app?action="+encodeURIComponent(action),opts).then(function(r){
+  return fetch("https://seo-service-by-ajay.vercel.app/api/app?action="+encodeURIComponent(action),opts).then(function(r){
     return r.text().then(function(txt){var j={};try{j=txt?JSON.parse(txt):{};}catch(e){j={error:txt};}
       if(!r.ok)throw new Error(j.error||("Request failed ("+r.status+")"));return j;});
   });
@@ -224,7 +224,7 @@ function render(){
     var active=ROUTE.name===n.k||(ROUTE.name==="editor"&&ROUTE.extra===n.k);
     return '<a href="#/'+n.k+'" data-nav="'+n.k+'" class="'+(active?"on":"")+'"><span class="ico" aria-hidden="true">'+n.ico+"</span>"+esc(t(n.k))+badge+"</a>";}).join("");
   app.innerHTML='<div class="shell">'
-   +'<aside class="sidebar" id="sidebar"><div class="brand"><img src="/assets/logo.png" alt="SEO Service By Ajay logo"><div><b>SEO Service By Ajay</b><small>Admin CMS</small></div></div>'
+   +'<aside class="sidebar" id="sidebar"><div class="brand"><img src="https://seo-service-by-ajay.vercel.app/assets/logo.png" alt="SEO Service By Ajay logo"><div><b>SEO Service By Ajay</b><small>Admin CMS</small></div></div>'
    +'<nav class="side-nav" aria-label="Admin">'+nav
    +'<a href="/" target="_blank" rel="noopener"><span class="ico">↗</span>'+esc(t("viewSite"))+"</a>"
    +'<a href="#" id="nav-logout"><span class="ico">⏻</span>'+esc(t("logout"))+"</a></nav>"
@@ -258,7 +258,7 @@ var SETUP=false;
 function renderLogin(app){
   app.innerHTML='<div class="login-wrap"><form class="login-card" id="login-form">'
    +'<div style="text-align:right;margin-bottom:6px">'+langToggle()+"</div>"
-   +'<div class="brand"><img src="/assets/logo.png" alt="SEO Service By Ajay logo"><div><div class="sub">SEO Service By Ajay</div><h1>'+esc(SETUP?t("setup"):t("login"))+"</h1></div></div>"
+   +'<div class="brand"><img src="https://seo-service-by-ajay.vercel.app/assets/logo.png" alt="SEO Service By Ajay logo"><div><div class="sub">SEO Service By Ajay</div><h1>'+esc(SETUP?t("setup"):t("login"))+"</h1></div></div>"
     +(READONLY?'<div class="alert warn" role="alert">⚠️ Storage quota suspended — read-only mode. Edits will not save until storage is restored.</div>':"")
    +'<p class="mut small">'+esc(SETUP?t("setupNote"):t("loginNote"))+"</p>"
    +'<label for="li-user">'+esc(t("username"))+'</label><input id="li-user" type="text" autocomplete="username" value="admin" '+(SETUP?"readonly":"")+">"
